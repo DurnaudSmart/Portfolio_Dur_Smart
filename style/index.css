@@ -1,0 +1,93 @@
+
+
+.presentation img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    object-position: center 30%;
+} 
+
+
+.presentation{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.presentation div{
+    width: 60%;
+} 
+
+.presentation h1{
+    margin-bottom: 30px;
+}
+
+
+.presentation p{
+    padding-bottom: 20px;
+    line-height: 1.8;
+}
+
+
+
+.boutton{
+  display: inline-block;
+  background: linear-gradient(#204630, #208145);
+  color: white;
+  border-radius: 50px;
+  padding: 15px 20px;
+}
+
+.boutton:hover{
+    background: linear-gradient(#5f6361, #2fc769);
+    color: white;
+} 
+
+
+
+
+@media screen and (max-width: 600px) {
+
+    .presentation {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        width: 90%;
+        gap: 25px;
+        padding: 30px 0;
+    }
+
+    .presentation div {
+        width: 100%;
+    }
+
+    .presentation img {
+        width: 190px;
+        height: 190px;
+    }
+
+    .presentation h1 {
+        font-size: 1.3em;
+        margin-bottom: 20px;
+        line-height: 1.4;
+    }
+
+    .presentation p {
+        font-size: 0.9em;
+        line-height: 1.7;
+        padding-bottom: 25px;
+    }
+
+
+
+    .boutton {
+        font-size: 0.8em;
+        padding: 13px 18px;
+    }
+
+}

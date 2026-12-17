@@ -1,0 +1,209 @@
+
+*{
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Manrope', sans-serif;
+    background-color: black;
+    color: white;
+    font-size: 1em;
+}
+
+main{
+    padding-top: 80px;
+}
+
+
+.container{
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    top: 20px;
+    justify-content: center;
+    
+}
+
+nav div{
+    background-color: rgb(10, 59, 49);
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    width: 50%;
+    margin: auto;
+    padding: 20px 0px;
+    border-radius: 30px 30px;
+}
+
+
+
+nav a{
+    padding: 0px 15px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+
+a:hover{
+    border: 1px gray dotted;
+    transition: 0.3s;
+}
+
+a:active{
+    
+    color: rgb(28, 150, 103);
+}
+
+.active{
+    border: 1px gray dotted;
+    color: rgb(28, 150, 103);
+}
+
+h1{
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  color: rgb(28, 150, 103);
+  font-size: 2em;
+}
+
+h2{
+  font-family: "Lato", sans-serif;
+  font-weight: 600;
+  font-size: 2em;
+  font-style: normal;
+  
+}
+
+p, li{
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+
+section{
+    padding: 80px;
+}
+
+
+footer{
+    background-color: rgb(18, 26, 25);
+    
+}
+
+.contact{
+    padding: 30px 50px 50px 50px;
+}
+    
+
+.cont_tel_email{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    padding: 30px;
+    align-items: center;
+}
+
+.mention_legale{
+    display: flex;
+    justify-content: center;
+    font-size:small;
+}
+
+.AA{
+    text-align: center;
+    border: 1px rgb(80, 73, 73) solid;
+    border-radius: 5%;
+    background-color: rgb(34, 45, 46);
+    color:darkgray;
+    padding: 30px;
+    box-shadow: 8px 8px 10px rgb(12, 7, 7);
+}
+
+.lien_Lnk {
+    display: inline-block; 
+}
+
+.ligne-separateur{
+    opacity: 0.5;
+    margin-bottom: 20px;
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        top: 10px;
+        padding: 0 10px;
+    }
+
+    nav div {
+        width: 100%;
+        padding: 10px 5px;
+        gap: 5px;
+        border-radius: 25px;
+    }
+
+    nav a {
+        padding: 5px;
+        font-size: 13px;
+    }
+
+    main {
+        padding-top: 75px;
+    }
+
+    
+    section {
+        padding: 30px 5%;
+    }
+
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p, li {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    
+    .contact {
+        padding: 25px 5%;
+    }
+
+    .cont_tel_email {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 10px 0;
+        margin-bottom: 25px;
+    }
+
+    .AA {
+        width: 100%;
+        padding: 20px 10px;
+    }
+
+    .mention_legale {
+        text-align: center;
+        font-size: 11px;
+        line-height: 1.6;
+    }
+}

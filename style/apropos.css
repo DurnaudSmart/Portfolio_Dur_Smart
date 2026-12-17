@@ -1,0 +1,126 @@
+
+.apropos{
+    width: 1000px;
+    margin: auto;
+}
+ 
+.apropos h1{
+    font-size: 3em;
+}
+
+.apropos h2{
+    font-size: 2.5em;
+}
+
+.apropos div{
+    text-align: justify;
+    padding: 20px 80px;
+    width: 650px;
+    margin: auto;
+}
+
+
+h1, h2{
+    text-align:center;
+    margin-bottom: 10px;
+}
+
+.services{
+    padding-top: 30px;
+}
+
+.services div{
+    padding: 0px 80px;
+    width: 650px;
+    margin: auto;
+}
+
+.Logiciels h2{
+    padding-bottom: 30px;
+}
+
+.Logiciels img{
+    width: 96px;
+    height: auto;
+}
+
+.Log_logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.Log_logo div{
+    display: flex;
+    gap: 30px;
+}
+
+.Log_logo img:hover{
+    opacity: 0.7;
+}
+
+
+
+
+@media screen and (max-width: 600px) {
+    
+    .apropos {
+        width: 90%;
+        max-width: 90%;
+    }
+
+    .apropos h1 {
+        font-size: 2em;
+    }
+
+    .apropos h2 {
+        font-size: 1.7em;
+    }
+
+    .apropos div {
+        width: 100%;
+        padding: 15px 5px;
+    }
+
+    .apropos p {
+        font-size: 0.9em;
+        line-height: 1.8;
+    }
+
+
+    h1, h2 {
+        margin-bottom: 15px;
+    }
+
+
+    .services {
+        padding-top: 20px;
+    }
+
+    .services div {
+        width: 100%;
+        padding: 0px 30px;
+    }
+
+    .Logiciels h2 {
+        font-size: 1.5em;
+        padding-bottom: 20px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .Logiciels img {
+        width: 55px;
+    }
+
+    .Log_logo {
+        gap: 25px;
+    }
+
+    .Log_logo div {
+        gap: 20px;
+        justify-content: center;
+    }
+
+}

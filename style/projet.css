@@ -1,0 +1,104 @@
+
+
+.PFE img{
+    width: 500px;
+    height: auto;
+}
+
+
+.SIG_web, .BV, .PFE{
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+
+
+
+.BV img{
+    width: 500px;
+    height: auto;
+    border: 1px white solid;
+}
+.SIG_web img{
+    width: 700px;
+    height: 350px;
+    border: 1px white solid;
+}
+
+.Description{
+    width: 600px;
+    justify-content: center;
+    border: 1px rgb(19, 18, 18) solid;
+    padding: 30px 10px;
+    box-shadow: 5px 5px 20px rgb(28, 63, 44);
+}
+
+
+h3{
+    color: rgb(25, 165, 165);
+    padding-bottom: 20px;
+}
+
+img{
+    opacity: 0.95;
+}
+
+
+
+
+@media screen and (max-width: 600px) {
+    
+
+    * {
+        box-sizing: border-box;
+    }
+
+    main {
+        padding-top: 80px;
+    }
+
+    .Description {
+        order: 1;
+    }
+
+    .PFE img,
+    .images {
+        order: 2;
+    }
+
+
+    .PFE,
+    .SIG_web,
+    .BV {
+        flex-direction: column;
+        width: 90%;
+        gap: 25px;
+        margin: 45px auto;
+    }
+
+
+    .Description {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px 15px;
+    }
+
+    .Description h3 {
+        font-size: 1.1em;
+        text-align: center;
+        line-height: 1.5;
+    }
+
+    .Description ul {
+        font-size: 0.9em;
+        padding-left: 20px;
+        line-height: 1.7;
+    }
+
+    
+    .SIG_web img, .PFE img, .BV img  {
+        width: 100%;
+        height: auto;
+    }
+    
+}
